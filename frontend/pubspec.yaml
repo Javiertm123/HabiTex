@@ -1,0 +1,50 @@
+name: habitechs
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+# --- ESTE BLOQUE FALTABA ---
+# Le dice a Flutter qué versión de Dart usar.
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+# -----------------------------
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # ------------------------------------
+  # --- Gestión de Estado (El Cerebro) ---
+  flutter_riverpod: ^2.5.1
+
+  # --- Red (El "Mesero") ---
+  dio: ^5.5.0+1
+
+  # --- Enrutamiento (El "Mapa") ---
+  go_router: ^14.2.0
+
+  # --- Almacenamiento Seguro (La "Bóveda" para el Token) ---
+  flutter_secure_storage: ^9.2.2
+
+  # --- Utilidades y UI Gráfica (Como pediste) ---
+  lottie: ^3.1.2         # Para animaciones (LottieFiles)
+  iconsax: ^0.0.8        # Iconos modernos
+  intl: 0.20.2          # Para formatear fechas (Reservas)
+  table_calendar: ^3.1.2 # Para el calendario de reservas
+  qr_flutter: ^4.1.0       # Para GENERAR el QR del Residente
+  mobile_scanner: ^5.1.1 # Para ESCANEAR el QR (Guardia)
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # --- Asegúrate de añadir la carpeta de assets! ---
+  # (Descarga una animación de https://lottiefiles.com/ y ponla aquí)
+  assets:
+    - assets/animations/
